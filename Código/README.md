@@ -71,7 +71,7 @@ As dependências podem ser instaladas com:
 python -m pip install numpy pandas matplotlib seaborn scipy statsmodels scikit-learn prophet
 ```
 
-As versões exatas das bibliotecas usadas na execução de verificação constam do ficheiro `versoes_ambiente.txt`, incluído nesta pasta `Código/`. Para uma reprodução integral, devem ser usadas essas versões:
+As versões exatas das bibliotecas usadas na execução de verificação constam do ficheiro `versoes_ambiente.txt`, incluído nesta pasta `Código/`. Essa execução usou o Python 3.14.5. Para uma reprodução integral, devem ser usadas essas versões:
 
 ```bash
 python -m pip install -r versoes_ambiente.txt
@@ -217,8 +217,10 @@ Secção C.5. Cada comparação apresentada na dissertação envolve apenas cen�
 obtidos na mesma execução. O ficheiro `versoes_ambiente.txt` documenta o ambiente
 da execução de verificação.
 
-Uma nova execução do pipeline reescreve `resultados/` e não altera
+Uma nova execução do pipeline reescreve os ficheiros que produz em `resultados/`, `ficheiros_intermedios/` e `figuras/`, e não altera
 `resultados_verificacao/`.
+
+`ficheiros_intermedios/` contém apenas os diagnósticos da junção e da qualidade dos dados (`02_1_*`, `02_2_*`), as estatísticas descritivas (`03_*`) e as métricas de validação do gerador (`05_*`, `05_1_*`) do split 500. Os restantes ficheiros intermédios são criados pelos scripts.
 
 ## Reprodutibilidade
 
